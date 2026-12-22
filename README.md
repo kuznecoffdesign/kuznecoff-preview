@@ -1,4 +1,4 @@
 # kuznecoff-preview
 GitHub Pages preview of kuznecoff-site develop
 
-Current preview source: `46f328f96cd16a7d88bcefd14bf364c763d0b863`
+Current preview source: `8f1e878cae5fa73f96dd68bd106bab261208e13a`
